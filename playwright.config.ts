@@ -45,5 +45,21 @@ export default defineConfig({
         },
       },
     },
+    {
+      name: 'legacy',
+      testDir: './tests/legacy',
+      use: {
+        ...devices['Desktop Chrome'],
+        baseURL: 'https://www.saucedemo.com',
+      },
+    },
+    {
+      name: 'exploratory',
+      testDir: './tests/exploratory',
+      use: {
+        ...devices['Desktop Chrome'],
+        baseURL: 'https://www.saucedemo.com',
+      },
+    },
   ],
 });

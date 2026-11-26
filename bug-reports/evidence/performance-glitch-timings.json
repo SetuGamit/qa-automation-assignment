@@ -1,0 +1,14 @@
+{
+  "measuredAt": "2026-11-26T15:11:29Z",
+  "environment": "https://www.saucedemo.com (Playwright Desktop Chrome 1280x800)",
+  "timingsMs": {
+    "standard_user": {
+      "loginMs": 314,
+      "sortLowToHighMs": 70
+    },
+    "performance_glitch_user": {
+      "loginMs": 5300,
+      "sortLowToHighMs": 5092
+    }
+  }
+}
