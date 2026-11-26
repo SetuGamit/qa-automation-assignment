@@ -35,5 +35,15 @@ export default defineConfig({
         storageState: STORAGE_STATE_PATH,
       },
     },
+    {
+      name: 'api',
+      testDir: './tests/api',
+      use: {
+        baseURL: 'https://restful-booker.herokuapp.com',
+        extraHTTPHeaders: {
+          Accept: 'application/json',
+        },
+      },
+    },
   ],
 });
